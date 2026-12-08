@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name: HEMAPRIYA P ** | | **Reg. No.: 212225040126** | |
+| **Name: HEMAPRIYA P** | | **Reg. No: 212225040126** | |
 |---|---|---|---|
 | **Date: 08.12.2026** |
 
